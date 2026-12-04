@@ -820,7 +820,7 @@ pipeline/
 
 如果本流程对研究有帮助，请引用本仓库：
 
-> Ji Y. siRNA 设计流程, version 1.0.0, 2026. https://github.com/jiyongkun/siRNA-design
+> Ji, Y. (2026). siRNA design pipeline (Version 1.0.0) [Computer software]. https://github.com/jiyongkun/siRNA-design
 
 引用信息记录在 [`CITATION.cff`](CITATION.cff) 中，GitHub 页面右侧的「Cite this repository」按钮可直接导出 BibTeX 或 APA 格式。
 

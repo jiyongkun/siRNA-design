@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-message: "使用本流程时，请按下述格式引用。"
-title: "siRNA 设计流程"
-abstract: "从靶基因的 NCBI RefSeq 转录本出发，枚举 19 nt 候选位点，结合 RNAplfold 结构可及性、Ensembl cDNA 的 BLAST 比对与同家族相似性检查，输出排序后的候选表、合成订单表和双链 FASTA。仅用于科研阶段的序列筛选。"
+message: "If you use this software, please cite it as below."
+title: "siRNA design pipeline"
+abstract: "Starting from NCBI RefSeq transcripts of the target genes, this pipeline enumerates 19-nt candidate sites and combines RNAplfold structural accessibility, BLAST screening against Ensembl cDNA, and paralog similarity checks to produce ranked candidate tables, synthesis order sheets, and duplex FASTA files. Intended for research-stage sequence screening only."
 type: software
 authors:
   - family-names: "Ji"
