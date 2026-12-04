@@ -113,8 +113,10 @@ def main():
                                     "-max_target_seqs", max_targets,
                                     "-out", common.out_path(cfg, "hits_cdna.tsv")])
 
+    # 家族 FASTA 的标题是“基因|转录本|坐标”，不是合法序列编号，
+    # 因此这里不加 -parse_seqids，否则 makeblastdb 会拒绝建库。
     run([makeblastdb, "-in", family_fasta, "-dbtype", "nucl",
-         "-out", family_db, "-parse_seqids"])
+         "-out", family_db])
     run([blastn] + common_params + ["-query", queries, "-db", family_db,
                                     "-max_target_seqs", family_max_targets,
                                     "-out", common.out_path(cfg, "hits_family.tsv")])
