@@ -788,6 +788,7 @@ conda install -c bioconda blast
 pipeline/
 ├── README.md
 ├── LICENSE
+├── CITATION.cff
 ├── requirements.txt
 ├── environment.yml
 ├── config.example.json
@@ -816,6 +817,12 @@ pipeline/
 ---
 
 ## 引用与致谢
+
+如果本流程对研究有帮助，请引用本仓库：
+
+> Ji Y. siRNA 设计流程, version 1.0.0, 2026. https://github.com/jiyongkun/siRNA-design
+
+引用信息记录在 [`CITATION.cff`](CITATION.cff) 中，GitHub 页面右侧的「Cite this repository」按钮可直接导出 BibTeX 或 APA 格式。
 
 本流程使用以下工具、数据库和经验规则。发表时请按需引用：
 

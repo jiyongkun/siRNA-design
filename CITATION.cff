@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "使用本流程时，请按下述格式引用。"
+title: "siRNA 设计流程"
+abstract: "从靶基因的 NCBI RefSeq 转录本出发，枚举 19 nt 候选位点，结合 RNAplfold 结构可及性、Ensembl cDNA 的 BLAST 比对与同家族相似性检查，输出排序后的候选表、合成订单表和双链 FASTA。仅用于科研阶段的序列筛选。"
+type: software
+authors:
+  - family-names: "Ji"
+    given-names: "Yongkun"
+    email: "jiyongkun@foxmail.com"
+version: 1.0.0
+date-released: 2026-12-04
+repository-code: "https://github.com/jiyongkun/siRNA-design"
+url: "https://github.com/jiyongkun/siRNA-design"
+license: MIT
+keywords:
+  - siRNA
+  - RNA interference
+  - sequence design
+  - off-target
