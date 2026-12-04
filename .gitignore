@@ -1,0 +1,15 @@
+# 用户自己的配置与运行结果
+config.json
+runs/
+db/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 系统与编辑器文件
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

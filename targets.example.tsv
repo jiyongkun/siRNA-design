@@ -1,0 +1,7 @@
+symbol	gene_id	role	family_group
+TP53	7157	target	P53
+TP63	8626	family	P53
+EGFR	1956	target	ERBB
+ERBB2	2064	family	ERBB
+MYC	4609	target	
+GAPDH	2597	control	

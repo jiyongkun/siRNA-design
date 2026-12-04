@@ -1,0 +1,82 @@
+{
+  "project": {
+    "name": "human_example",
+    "workdir": "runs/human_example"
+  },
+  "species": {
+    "scientific_name": "Homo sapiens",
+    "ncbi_organism": "Homo sapiens",
+    "assembly": "GRCh38",
+    "ensembl_slug": "homo_sapiens",
+    "ensembl_cdna_gz": "db/Homo_sapiens.GRCh38.cdna.all.fa.gz",
+    "cdna_fa": "db/human_cdna.fa",
+    "blast_db": "db/human_cdna"
+  },
+  "inputs": {
+    "targets_tsv": "targets.tsv"
+  },
+  "params": {
+    "window": 19,
+    "terminal_avoid_nt": 50,
+    "gc_min": 35,
+    "gc_max": 55,
+    "max_homopolymer": 3,
+    "sense_first_base": "GC",
+    "antisense_first_base": "AU",
+    "pre_blast_n": 300,
+    "n_select": 20,
+    "n_positive_controls": 2,
+    "n_negative_controls": 3,
+    "random_seed": 20260101,
+    "weights": {
+      "ui_tei": 10,
+      "reynolds": 10,
+      "amarzguioui": 10,
+      "accessibility": 25,
+      "gc": 15,
+      "position": 15,
+      "coverage": 15
+    },
+    "gc_target": 45,
+    "gc_penalty_per_pct": 1.5,
+    "position_scores": {
+      "full": 15,
+      "near_end": 10,
+      "utr": 5,
+      "unknown": 10
+    },
+    "accessibility": {
+      "enabled": true,
+      "window": 80,
+      "maxspan": 40,
+      "fallback": 0.4
+    },
+    "exclusions": {
+      "perfect_match": true,
+      "non_central_single_mismatch": true,
+      "family_min_identity": 94.0,
+      "family_seed": true
+    },
+    "mismatch_penalty": 3,
+    "mismatch_penalty_cap": 15,
+    "overlap_block_nt": 17,
+    "overlap_penalty_from_nt": 10,
+    "overlap_penalty": 3,
+    "overlap_penalty_cap": 9
+  },
+  "blast": {
+    "word_size": 7,
+    "evalue": 10,
+    "max_target_seqs": 5000,
+    "family_max_target_seqs": 100,
+    "threads": 0
+  },
+  "ncbi": {
+    "email": "",
+    "api_key": ""
+  },
+  "optional": {
+    "variants": true,
+    "literature_tsv": ""
+  }
+}
